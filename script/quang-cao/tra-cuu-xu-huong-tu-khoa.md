@@ -30,3 +30,9 @@ VinFast TL V: vinfast long an, vf3 giá, vf5 lái thử, vf6, vf7, limo green 7 
 3. Viết hook 3 giây đầu / dòng đầu bằng từ khóa khách đang tìm, câu từ đánh thẳng, gọn tinh tế, mục tiêu trên 9/10 cho bài chủ lực.
 4. Né từ vi phạm Facebook: tuyệt đối nhất/chắc chắn/cam kết, khan hiếm chưa kiểm chứng, ám chỉ cá nhân.
 5. Gửi Mr.LAX duyệt trước đăng/chạy quảng cáo. Ghi ngày tra cứu + từ khóa chính vào file bài.
+
+## Ví dụ thực tế Mr.LAX gửi 22/12/2026: Google Trends "hyundai palisade" vs "xe palisade", Việt Nam, Năm qua
+- Nội dung tìm kiếm hàng đầu: hyundai palisade 2026 (+110%), palisade 2026 (+110%), palisade hyundai 2026 (+110%), giá hyundai palisade (-10%), hyundai palisade giá (-10%), xe hyundai (-10%).
+- Đang trở nên phổ biến (ĐỘT BIẾN): hyundai palisade 2026 all new, hyundai palisade 2027, tucson 2026, hyundai tucson hybrid, mazda cx90, subaru forester, santafe 2027.
+- Cách dùng: khi viết Palisade ưu tiên hook "Palisade 2026 All New", "giá Palisade", so sánh nhu cầu Tucson Hybrid/Santa Fe; không so sánh tiêu cực hãng khác. Chọn khoảng thời gian Tháng qua/3 tháng qua để bắt nhu cầu gần, Năm qua để xem mùa vụ.
+- Thao tác: mục Khám phá, nhập 2 cụm so sánh, chọn Vietnam, đổi khoảng thời gian, kéo xuống Nội dung tìm kiếm có liên quan, xem Hàng đầu và Đang trở nên phổ biến, bấm tải xuống nếu cần lưu CSV.
