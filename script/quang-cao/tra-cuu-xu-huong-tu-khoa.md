@@ -36,3 +36,9 @@ VinFast TL V: vinfast long an, vf3 giá, vf5 lái thử, vf6, vf7, limo green 7 
 - Đang trở nên phổ biến (ĐỘT BIẾN): hyundai palisade 2026 all new, hyundai palisade 2027, tucson 2026, hyundai tucson hybrid, mazda cx90, subaru forester, santafe 2027.
 - Cách dùng: khi viết Palisade ưu tiên hook "Palisade 2026 All New", "giá Palisade", so sánh nhu cầu Tucson Hybrid/Santa Fe; không so sánh tiêu cực hãng khác. Chọn khoảng thời gian Tháng qua/3 tháng qua để bắt nhu cầu gần, Năm qua để xem mùa vụ.
 - Thao tác: mục Khám phá, nhập 2 cụm so sánh, chọn Vietnam, đổi khoảng thời gian, kéo xuống Nội dung tìm kiếm có liên quan, xem Hàng đầu và Đang trở nên phổ biến, bấm tải xuống nếu cần lưu CSV.
+
+## Ví dụ Keyword Tool Mr.LAX gửi 22/12/2026: "hyundai palisade"
+- Thao tác: chọn nền tảng Google (hoặc YouTube/TikTok/Instagram tùy bài), nhập từ khóa gốc, Country = Vietnam, Language = Vietnamese - Tiếng Việt, bấm tìm.
+- Kết quả ví dụ: Total Keywords 647 gợi ý. Xem 3 tab Keyword Suggestions, Questions, Prepositions để lấy hook dạng câu hỏi khách hay tìm.
+- Xuất dữ liệu: bấm biểu tượng tải xuống góc dưới phải, chọn Export to CSV (hoặc Excel), lưu file kèm ngày tra cứu để lọc từ khóa ý định mua: giá, lăn bánh, trả góp, ưu đãi, lái thử, Long An.
+- Bản miễn phí bị mờ Search Volume/Trend/CPC/Competition; không bịa số volume, chỉ dùng danh sách từ khóa gợi ý. Muốn số liệu đầy đủ cần Keyword Tool Pro.
