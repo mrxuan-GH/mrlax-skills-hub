@@ -42,3 +42,6 @@ VinFast TL V: vinfast long an, vf3 giá, vf5 lái thử, vf6, vf7, limo green 7 
 - Kết quả ví dụ: Total Keywords 647 gợi ý. Xem 3 tab Keyword Suggestions, Questions, Prepositions để lấy hook dạng câu hỏi khách hay tìm.
 - Xuất dữ liệu: bấm biểu tượng tải xuống góc dưới phải, chọn Export to CSV (hoặc Excel), lưu file kèm ngày tra cứu để lọc từ khóa ý định mua: giá, lăn bánh, trả góp, ưu đãi, lái thử, Long An.
 - Bản miễn phí bị mờ Search Volume/Trend/CPC/Competition; không bịa số volume, chỉ dùng danh sách từ khóa gợi ý. Muốn số liệu đầy đủ cần Keyword Tool Pro.
+
+## QUY TẮC BẮT BUỘC Mr.LAX chốt 22/12/2026
+Từ nay mỗi lần viết content/quảng cáo Hyundai hoặc VinFast phải luôn truy xuất Google Trends + Keyword Tool làm chung, kèm kết quả tra cứu (ngày, từ khóa chính/phụ, cụm đột biến) trong file bài trước khi gửi duyệt. Chưa tra cứu thì chưa coi là bài hoàn chỉnh. Lưu dữ liệu tra cứu và bài quảng cáo lên đúng repo GitHub của hãng để sử dụng sau này.
