@@ -4,14 +4,14 @@
 Dựa trên bộ nhận diện HTV (02/2025) và ấn phẩm HTV phát hành tháng 12/2026.
 
 ## 1. Thông tin cố định (không tự sửa)
-- Tên đại lý: [Tên đại lý], Đại lý ủy quyền của Hyundai Thành Công Việt Nam
-- Địa chỉ showroom: [Địa chỉ]
-- Hotline đại lý: [Hotline] · Website: [Website] · Fanpage: [Tên fanpage]
+- Tên đại lý: Long An, Đại lý ủy quyền của Hyundai Thành Công Việt Nam
+- Địa chỉ showroom: Số 24 QL1A, Khu TTHCT, Phường Long An, Tỉnh Tây Ninh
+- Hotline đại lý: 0937.863.862 · Website: https://www.facebook.com/mrxuan0937863862/ · Fanpage: Hyundai Long An
 - Tổng đài Hyundai Thành Công: 1900 56 1212 · Website HTV: www.hyundai.thanhcong.vn
 
 ## 2. Tên gọi chuẩn
 - Hãng: "Hyundai Thành Công Việt Nam" (viết tắt HTV chỉ dùng nội bộ, không đưa vào bài cho khách).
-- Đại lý: "Đại lý ủy quyền Hyundai" hoặc "Hyundai [Tên đại lý]".
+- Đại lý: "Đại lý ủy quyền Hyundai" hoặc "Hyundai Long An".
 - Tên xe viết đúng như HTV: Hyundai ACCENT, CRETA, GRAND i10, VENUE, TUCSON, TUCSON Hybrid, SANTA FE, PALISADE, All new PALISADE Hybrid, STARGAZER. Không viết tắt, không viết sai hoa thường.
 - Tên phiên bản, tên công nghệ giữ nguyên: Prestige, Calligraphy, Hyundai SmartSense, Turbo Hybrid, HTRAC.
 - Slogan dòng xe chỉ dùng câu HTV đã công bố. Ví dụ: All new PALISADE Hybrid: "Diện mạo đẳng cấp. Vị thế xứng tầm."; Hyundai Turbo Hybrid: "Uy lực. Tinh tế."
@@ -27,8 +27,8 @@ Dựa trên bộ nhận diện HTV (02/2025) và ấn phẩm HTV phát hành th�
 | Kênh | Xưng hô | Độ dài | Cách viết |
 |---|---|---|---|
 | Facebook | Em – anh chị | 60–150 chữ | Câu mở đầu chạm nỗi lo hoặc mong muốn của khách → 2–3 lợi ích → ưu đãi (nếu có) → 1 lời mời → thông tin đại lý. Tối đa 5 hashtag. |
-| Website | Hyundai [Tên đại lý] – Quý khách | 400–800 chữ | Tiêu đề có tên xe. Đoạn mở 2–3 câu tóm ý chính. Chia mục bằng tiêu đề phụ. Kết bài có thông tin đại lý và lời mời. |
-| Email | Hyundai [Tên đại lý] – Quý khách (có tên khách thì gọi "Anh/Chị [Tên]") | 80–200 chữ | Tiêu đề email dưới 60 ký tự. Mở bằng lời chào có tên khách. 1 mục đích, 1 nút hoặc 1 lời mời. Chữ ký đủ tên TVBH, đại lý, hotline. |
+| Website | Hyundai Long An – Quý khách | 400–800 chữ | Tiêu đề có tên xe. Đoạn mở 2–3 câu tóm ý chính. Chia mục bằng tiêu đề phụ. Kết bài có thông tin đại lý và lời mời. |
+| Email | Hyundai Long An – Quý khách (có tên khách thì gọi "Anh/Chị [Tên]") | 80–200 chữ | Tiêu đề email dưới 60 ký tự. Mở bằng lời chào có tên khách. 1 mục đích, 1 nút hoặc 1 lời mời. Chữ ký đủ tên TVBH, đại lý, hotline. |
 | Zalo | Em – anh chị (gọi theo tên khách nếu biết) | 30–80 chữ | Như nhắn tin thật: chào, nói 1 việc, hỏi 1 câu để khách trả lời. Không gửi bài quảng cáo dài. |
 
 ## 5. Giá và ưu đãi
@@ -49,8 +49,8 @@ Dựa trên bộ nhận diện HTV (02/2025) và ấn phẩm HTV phát hành th�
 ## 7. Lời mời (mỗi bài chọn 1)
 - "Nhắn tin cho em để nhận báo giá và ưu đãi tháng này."
 - "Đặt lịch lái thử, em chuẩn bị xe sẵn theo giờ anh chị thuận tiện."
-- "Ghé showroom Hyundai [Tên đại lý], [Địa chỉ], để ngồi thử xe."
-- "Gọi hotline [Hotline] để được tư vấn."
+- "Ghé showroom Hyundai Long An, Số 24 QL1A, Khu TTHCT, Phường Long An, Tỉnh Tây Ninh, để ngồi thử xe."
+- "Gọi hotline 0937.863.862 để được tư vấn."
 
 ## 8. Tự soát trước khi xuất
 - Tên xe, phiên bản đúng như mục 2.
