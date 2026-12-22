@@ -1,0 +1,80 @@
+# QUY TẮC LÀM BANNER, POSTER QUẢNG CÁO · ĐẠI LÝ HYUNDAI
+
+Áp dụng cho ảnh Facebook, banner web, GDN, poster, standee, backdrop.
+Dựa trên bộ nhận diện HTV (02/2025) và ấn phẩm HTV phát hành tháng 12/2026. Ảnh mẫu đạt chuẩn: thư mục `anh-mau`.
+
+## 1. Bảy thành phần của một ấn phẩm
+1. Tiêu đề chính: tên xe hoặc tên chương trình
+2. Tiêu đề phụ: slogan hoặc thời hạn chương trình
+3. Hình ảnh quảng cáo: ảnh xe
+4. Yếu tố thu hút: hộp ưu đãi (con số lớn)
+5. Nội dung: ưu đãi, quà tặng, điều kiện áp dụng
+6. Thông tin đại lý
+7. Logo thương hiệu
+
+## 2. Hình ảnh xe
+- Xe luôn là thứ nổi bật nhất trên ấn phẩm.
+- Chỉ dùng ảnh xe chính hãng HTV, đúng dòng xe, phiên bản, màu.
+- Tối đa 3 xe trong một khung hình.
+- Ảnh nền và ảnh xe cùng một tông màu.
+- Ảnh do AI tạo hoặc chỉnh: giữ nguyên thân xe, logo, lưới tản nhiệt, đèn, mâm, biển tên. AI chỉ đổi nền, ánh sáng, con người. Không vẽ lại xe.
+
+## 3. Lớp nền và lớp hình ảnh
+- Ấn phẩm gồm 2 lớp: lớp hình ảnh (ảnh xe + tiêu đề) đặt trên lớp nền.
+- Lớp nền trắng: dùng cho mọi ấn phẩm.
+- Lớp nền Hyundai Sand (Warm Gray 1C, 50% độ đậm, khoảng #F2F0EE): dùng cho GDN, standee, banner online.
+- Nền ảnh: chỉ dùng nền có trong bộ CI hoặc KV của HTV.
+- Lớp hình ảnh có thể đặt sát cạnh trên, dưới, trái hoặc phải của ấn phẩm.
+
+## 4. Đơn vị khoảng cách B
+- B = (chiều rộng + chiều cao) / 50. Ví dụ 1080×1080: B ≈ 43 px.
+- Lề tối thiểu quanh tiêu đề, hộp ưu đãi, thông tin đại lý: 1B.
+- Logo HYUNDAI rộng 5B. Logo HYUNDAI | TC MOTOR rộng 7–10B.
+
+## 5. Logo
+- Dùng đúng file logo trong thư mục `logo` (PNG nền trong suốt), không tự vẽ lại logo.
+- Ưu tiên logo ngang. Logo dọc chỉ dùng khi HTV cho phép.
+- Vị trí: góc dưới bên phải. Riêng backdrop: góc trên bên phải.
+- Giữ vùng trống quanh logo bằng chiều cao chữ H. Không đặt chữ, hình vào vùng này.
+- Không kéo giãn, xoay, đổi màu, thêm hiệu ứng cho logo.
+- Kích thước tối thiểu: online rộng 40 mm, in rộng 60 mm.
+- Ảnh quảng cáo Facebook theo mẫu HTV tháng 12/2026 không có logo trong ảnh, thay bằng dải đen dưới cùng: "Hyundai Thành Công Việt Nam" bên trái, "1900 56 1212" bên phải.
+
+## 6. Chữ và màu
+- Tiêu đề chính: Hyundai Sans Head Medium. Tiêu đề phụ: Hyundai Sans Head Regular.
+- Con số ưu đãi: Hyundai Sans Text Bold. Thông tin đại lý: Hyundai Sans Text Regular hoặc Medium.
+- Chữ trên nền tối màu trắng, trên nền sáng màu xanh Hyundai (#002C5F) hoặc đen.
+- Màu chính: xanh Hyundai #002C5F, trắng, Sand. Hộp ưu đãi xanh đậm như mẫu HTV (khoảng #1D3767), chữ trắng.
+- Ảnh Facebook hạn chế chữ: chỉ tiêu đề, hộp ưu đãi, 1 dòng điều kiện, dải thông tin.
+
+## 7. Hộp ưu đãi
+- Hộp chữ nhật xanh đậm, chữ trắng, đặt góc trên bên phải hoặc dưới tiêu đề. Cách lề ít nhất 1B.
+- Không đặt hộp ưu đãi ở góc dưới bên phải (sát logo).
+- Viết như mẫu HTV: "Ưu đãi lên đến 68 triệu đồng" | "Lãi suất hấp dẫn từ 7.5 %/năm, Vay tối đa lên tới 90%". Con số to, đơn vị nhỏ bên cạnh.
+- Ưu đãi khác (bảo hành, quà) đặt ngoài hộp xanh, nằm trên lớp nền.
+- Luôn có dòng điều kiện chữ nhỏ phía dưới: "Quý khách hàng vui lòng liên hệ Đại lý Ủy quyền Hyundai gần nhất để biết thêm thông tin về chương trình ưu đãi & điều kiện áp dụng chi tiết cho từng dòng xe."
+
+## 8. Cụm thông tin đại lý
+- Đặt góc dưới bên trái, cùng hàng với logo.
+- Một phông, một cỡ chữ cho cả cụm. Tên đại lý in đậm.
+- Thứ tự: Hyundai Thành Công [Tên đại lý] · Địa chỉ · Website · Hotline.
+- Banner trên trang chủ website đại lý: chỉ để ảnh xe, tên xe và slogan. Banner trang tin tức, khuyến mãi: bắt buộc có logo và cụm thông tin.
+
+## 9. Kích thước thường dùng
+| Kênh | Kích thước |
+|---|---|
+| Facebook vuông | 1080×1080 |
+| Facebook ngang | 1200×628 |
+| Story, Reels, TikTok | 1080×1920 |
+| Ảnh bìa fanpage | 828×315 |
+| Banner web | 1920×575 (trang chủ), 1200×628 (máy tính), 375×285 (điện thoại) |
+| GDN | 300×250, 336×280, 300×600, 160×600, 728×90, 320×500 |
+| Poster | 600×900 mm, 1920×1080 px |
+
+## 10. Tự soát trước khi xuất
+- Xe nổi bật nhất, đúng dòng xe, không méo, không sai chi tiết, tối đa 3 xe.
+- Giá, ưu đãi, lãi suất, thời hạn đúng chương trình HTV. Có dòng điều kiện.
+- Logo đúng bản, đúng vị trí, đủ vùng trống.
+- Phông Hyundai Sans, đúng màu, lề tối thiểu 1B.
+- Thông tin đại lý đúng, một cỡ chữ.
+- Chữ tiếng Việt đủ dấu, không lỗi chính tả.
